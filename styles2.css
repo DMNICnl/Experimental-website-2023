@@ -1,0 +1,107 @@
+body {
+    background-image: url("pics/b52221ad9523fdbf09a0430143266da5.gif");
+    background-repeat: no-repeat;
+   background-size: cover;
+    background-color: black;
+    
+  }
+
+  .topnav {
+    overflow: hidden;
+    display: block;
+    font-family: sans-serif;
+    text-align: center;
+margin-left: -3mm;
+  }
+  .sticky {
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    background-color: rgb(25, 25, 25); /* Black w/opacity/see-through */
+    width: 101%;
+  }
+
+
+  .topnav a {
+    float: left;
+    color: #f2f2f2;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.5s;
+  }
+  
+  .topnav a:hover {
+    background-color: rgb(56, 38, 97);
+    color: #ddd;
+  }
+  
+  /* Create a right-aligned (split) link inside the navigation bar */
+  .topnav a.split {
+    float: right;
+    color: rgb(255, 255, 255 );
+  }
+  
+  .topnav a.split:hover{
+    color: #ddd;
+
+  }
+
+
+
+  .container {
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgb(25, 25, 25); /* Black w/opacity/see-through */
+    color: #ddd;
+    width: 85%;
+    font-family: sans-serif;
+    margin-left:7%;
+    margin-top:4cm;
+    padding-bottom: 0.1cm;
+  }
+
+  .text{
+    
+    margin-left: 0.5cm;
+  
+  }
+
+
+  .fade-in {
+    opacity: 0;
+    animation: fadeIn 2s ease-in-out forwards; 
+  }
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1; 
+    }
+  }
+
+  .nadpis {
+    text-align: center;
+    font-family: "bebas neue";
+    color: #ddd;
+    font-size: 20px;
+    margin-top: 1.5cm;
+    text-shadow: 5px 5px #000000;
+  }
+
+#formulapic{
+width: 300px;
+float: right;
+margin-right: 0.5cm;
+border-radius: 5px;
+margin-top: -0.5cm;
+
+}
+
+#RWP{
+    font-size: 50px;
+    font-family: "bebas neue";
+margin-bottom: -0.5cm;
+}
+

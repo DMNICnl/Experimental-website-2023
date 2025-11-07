@@ -1,0 +1,221 @@
+body {
+margin: 0%;
+   height: 100%;
+   background-image: url("pics/Zonder\ titel67_20230402000125.png");
+    height: 100%; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+   background-color: black;
+  }
+html{
+    height: 100%;
+    
+}
+  
+
+  
+  .text {
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgb(25, 25, 25); /* Black w/opacity/see-through */
+    color: #ddd;
+    width: 85%;
+    font-family: sans-serif;
+    margin-left:7%;
+    margin-top:4cm;
+    padding-bottom: 0.5cm;    
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2);
+  }
+
+.textpos{
+
+  margin-left: 0.5cm;
+
+}
+
+
+
+#w{
+font-family: "bebas neue";
+text-align: center;
+font-size: 50px;
+color:  rgb(25, 25, 25);
+}
+
+#o{
+  font-family: "bebas neue";
+  text-align: center;
+  font-size: 30px;
+  margin-top: -0.5cm;
+}
+  .topnav {
+    overflow: hidden;
+    display: block;
+    font-family: sans-serif;
+    text-align: center;
+  }
+  .sticky {
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    background-color: rgb(25, 25, 25); /* Black w/opacity/see-through */
+
+    width: 100%;
+  }
+
+
+  .topnav a {
+    float: left;
+    color: #f2f2f2;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.5s;
+  }
+  
+  .topnav a:hover {
+    background-color: rgb(56, 38, 97);
+    color: #ddd;
+  }
+  
+  /* Create a right-aligned (split) link inside the navigation bar */
+  .topnav a.split {
+    float: right;
+    color: rgb(255, 255, 255 );
+  }
+  
+  .topnav a.split:hover{
+    color: #ddd;
+
+  }
+
+.nadpis{
+margin-top: 1.5cm;
+margin-left: 0.5cm;
+}
+
+.text2{
+  font-family: "bebas neue";
+  color: #ddd;
+  font-size: 20px;
+  text-shadow: 5px 5px #000000;
+  position: relative;
+}
+
+.fadeIn {
+  animation: fadeIn 1s ease-in-out forwards;   animation-fill-mode: forwards;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeIn:nth-child(2) {
+  animation-delay: 1s;
+}
+
+.fadeIn:nth-child(3) {
+  animation-delay: 2s;
+}
+
+.jump-btn {
+  opacity: 0; 
+  position: relative;
+  animation-name: fadein, jumping;
+  animation-duration: 1s, 0.5s;
+  animation-delay: 3s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1, infinite;
+  animation-direction: normal, alternate; 
+}
+
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes jumping {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
+
+.sign{
+position: absolute;
+text-decoration: none;
+color: #000000;
+background-color: rgba(55, 255, 0, 0.5);
+padding: 10px;
+font-family: fantasy;
+border-radius: 5px;
+font-size: 20px;
+margin-left: 3.5cm;
+margin-top: -1.7cm;
+transition: 0.3s;
+}
+
+.sign:hover{
+color: white;
+background-color: rgb(23, 67, 11);
+;
+
+}
+
+.info {
+  color: #ddd;
+  margin-top: -0.5cm;
+  padding-bottom: 1cm;
+  background-image: url('pics/pnglamboc.png');
+  background-color: rgb(35, 35, 35);
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative; 
+}
+ul {
+  line-height: 1.5;
+  list-style: none;
+  display: inline-block;
+  vertical-align: top;
+  margin: 0;
+}
+li {
+  display: block;
+}
+.lines {
+  font-family: sans-serif;
+}
+#comm {
+  font-family: "bebas neue";
+  float: right;
+  font-size: 20px;
+  margin-right: 0.5cm;
+}
+#picture {
+  margin-top: 1cm;
+  width: 400px;
+  position: absolute;
+  top: 0; 
+  right: 0; 
+}
